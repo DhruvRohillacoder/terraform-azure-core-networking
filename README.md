@@ -104,8 +104,10 @@ This removes the resource group and the networking resources managed by this con
 
 ```bash
 rm -rf .terraform
-rm -f .terraform.lock.hcl terraform.tfstate terraform.tfstate.backup tfplan
+rm -f terraform.tfstate terraform.tfstate.backup tfplan
 ```
+
+Keep `.terraform.lock.hcl` under version control so future initializations use the reviewed provider selections.
 
 ## State and operational safety
 

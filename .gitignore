@@ -1,6 +1,5 @@
-# Terraform working directory and provider lock metadata
+# Terraform working directory
 .terraform/
-.terraform.lock.hcl
 
 # Terraform state and plan files
 *.tfstate
